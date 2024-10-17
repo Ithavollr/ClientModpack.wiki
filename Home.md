@@ -1,6 +1,6 @@
 ## Welcome Adventurer!
 
-If you are new to Minecraft, try checking out the [rules](), or just [changes from vanilla]() if you already know your way around the land of cubes ;)
+If you are new to Minecraft, try checking out the [rules](Rules of Ithavollr), or just [changes from vanilla]() if you already know your way around the land of cubes ;)
 
 ## The Tale of Ithavollr: A Realm Reforged by Cubes
 
