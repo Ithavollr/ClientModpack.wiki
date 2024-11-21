@@ -16,4 +16,4 @@
 
 # Content Added:
 
-Coming soon...
+* Craft XP bottles by interacting with an enchanting table while holding an empty bottle. XP bottles cost 11xp to craft, and give an average of 7xp when used, resulting in a typical cost of 4xp/bottle stored.
